@@ -1,0 +1,23 @@
+
+
+
+#Contents:
+__pycache__/
+*.py[cod]
+*.pyc
+
+.venv/
+venv/
+env/
+
+.env
+.env.*
+
+.vscode/
+
+.pytest_cache/
+.coverage
+
+db.sqlite3
+
+Made changes.
